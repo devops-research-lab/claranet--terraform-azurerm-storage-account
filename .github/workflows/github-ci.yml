@@ -1,5 +1,8 @@
 name: CI
-on: [push, pull_request]
 jobs:
   ci:
     uses: claranet/terraform-modules-ci/.github/workflows/ci-modules.yaml@main
+'on':
+  push: null
+  pull_request: null
+  workflow_dispatch: null
